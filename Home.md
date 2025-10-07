@@ -1,1 +1,2 @@
-Welcome to the G5-CarSwiper wiki!
+## CarSwiper
+CarSwiper provides a fun, innovative way to find rentable cars near you!
