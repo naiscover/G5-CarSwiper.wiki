@@ -1,1 +1,3 @@
-a
+- Minimalistic app
+- Smooth transitions between screens
+- More Images, making it language-barrier free
