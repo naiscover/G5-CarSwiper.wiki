@@ -29,6 +29,8 @@ Clarify — key facts/assumptions:
 - Can’t find cars for time frame
 - Can’t extend time for car time frame
 - Customer service does not help with problems
+
+
 Ideate — 5–7 candidate approaches:
 - Implement a swipe-based UI for car browsing and booking (similar to dating apps).
 - Use geolocation to show cars closest to the user for faster pick-up.
@@ -38,17 +40,34 @@ Ideate — 5–7 candidate approaches:
 - Swipe based UI and geolocation are widely used in modern apps, and can be built with existing frameworks. Other support and accessibility features can be integrated progressively throughout development. 
 - Users want quick, intuitive, and flexible booking. Swiping and “Quick Book” satisfy the need for speed and ease. 
 - These features can differentiate our app from other car rental platforms, making it more appealing to a larger audience and ensuring sustainable growth.
+
 ## 3) Validation with Mini‑Personas
-Mini‑Persona A 
+- Mini‑Persona A 
+
+
 Tourist/Wants car in different country
+
+
 Matches: Wants to book effortlessly and find desired car quickly
+
+
 Contrasts: Language-Barrier 
+
+
 Evidence: Travel Forums often complain about unclear and language unfriendly UI
 
-Mini‑Persona B 
+- Mini‑Persona B 
+
+
 Traveler/Rents cars for occasional trips
+
+
 Matches: Needs clear pickup times 
+
+
 Contrasts: Cares about price
+
+
 Evidence: Many people seem to care about price and clear instructions
 
 ## 4) Users, Requirements & Acceptance Criteria
@@ -56,20 +75,30 @@ Primary User: Drivers who need a car  Secondary Stakeholders: Less tech-savvy re
 
 ## 4.1 User Stories (EPIC → stories) : 
 Note: EPIC is a large goal broken into multiple user stories
+
+
 EPIC: As a user, I want to book a vehicle through the app in a simple, accessible, and inclusive way so that I can find, filter, and confirm rentals without barriers.
+
+
 Stories:
-As a caretaker, I want to easily filter for wheelchair friendly vehicles so that my patient can easily access the car
-​​As a non-native speaker, I want to easily navigate the app so that I can book without troubles.
+- As a caretaker, I want to easily filter for wheelchair friendly vehicles so that my patient can easily access the car
+​​- As a non-native speaker, I want to easily navigate the app so that I can book without troubles.
 
 ## 4.2 Acceptance Criteria (Given/When/Then)
 Story: As a tourist, I want to book for when I land to when I leave so that I can use the car immediately.
-• Given I input my desired time, When I search for a car. Then  I see all available cars for that time
-• Given there’s no cars for my desired time. When I tap “Alternate Options”. Then I see options related to same car different time, different car same time
+- Given I input my desired time, When I search for a car. Then  I see all available cars for that time
+- Given there’s no cars for my desired time. When I tap “Alternate Options”. Then I see options related to same car different time, different car same time
 
 ## 4.3 Non‑Functional Requirements
-Accessibility: Simple UI to easily navigate/Language Barrier Free    
+Accessibility: Simple UI to easily navigate/Language Barrier Free 
+
+   
 Performance: Smooth on IOS and Android    
+
+
 Privacy/Security: All Data privately stored and cannot be shared without consent
+
+
 Reliability: Responsive with minimum delay and/or glitches.
 
 ## 4.4 Assumptions & Dependencies
@@ -77,6 +106,8 @@ Assume
 - User has a driver’s license
 - Users are old enough to rent a car
 - Users have payment
+
+
 Dependent on
 - Users with cars to rent
 - Mobile Platforms
@@ -84,6 +115,8 @@ Dependent on
 ## 5) Software Development Approach
 Approach: Agile/Scrum
 We will be using the Agile/Scrum approach because when working on our app with our schedules, it will be easiest to meet up, work on a chunk of the app, and reflect on how we are doing, and then repeat until we finish. This will be the simplest method to plan out and work on the project, considering we are not professionals yet.
+
+
 Preferred technologies/tools (if any): Python, HTML, CSS.
 
 ## 6) Communication Plan
